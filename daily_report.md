@@ -1,4 +1,4 @@
-# 游戏行业日报 2026-12-07
+# 游戏行业日报 2026-12-08
 
 ## [https://www.gamelook.com.cn/](https://www.gamelook.com.cn/)
 无内容
